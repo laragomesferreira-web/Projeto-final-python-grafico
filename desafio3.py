@@ -1,0 +1,1 @@
+#Observacoes interessantes encontradas no resultado da pesquisa e que a maioria das pessoas se considera saudavel, porem nao consumem frutas, o que pode afetar na veracidade dos resultados da pesquisa

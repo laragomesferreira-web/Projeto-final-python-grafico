@@ -1,0 +1,1 @@
+#As colunas de saude dos candidatos que preencheram o fomulario merece ser transformada em grafico, porque dai podemos verificar se a maioria dos candidatos e saudavel ou nao
